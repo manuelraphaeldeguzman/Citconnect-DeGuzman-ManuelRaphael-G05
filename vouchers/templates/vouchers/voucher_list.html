@@ -3,55 +3,67 @@
 {% block title %}Voucher Management{% endblock %}
 
 {% block content %}
+
 <div class="container mt-4">
-    <div class="d-flex justify-content-between align-items-center mb-3">
-        <h2>Voucher Management</h2>
-        <a href="{% url 'voucher-create' %}" class="btn btn-primary">
-            Create Voucher
-        </a>
-    </div>
+    <div class="card citconnect-card p-4">
 
-    {% if messages %}
-        {% for message in messages %}
-            <div class="alert alert-success">{{ message }}</div>
-        {% endfor %}
-    {% endif %}
+        <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+            <h2 class="mb-0">Voucher Management</h2>
 
-    {% if vouchers %}
-        <div class="table-responsive">
-            <table class="table table-bordered table-striped">
-                <thead>
-                    <tr>
-                        <th>Voucher Code</th>
-                        <th>Created By</th>
-                        <th>Created At</th>
-                        <th>Actions</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    {% for voucher in vouchers %}
-                        <tr>
-                            <td>{{ voucher.voucher_code }}</td>
-                            <td>{{ voucher.created_by.user.username }}</td>
-                            <td>{{ voucher.created_at|date:"M d, Y" }}</td>
-                            <td>
-                                <a href="{% url 'voucher-update' voucher.pk %}"
-                                   class="btn btn-sm btn-warning">
-                                    Edit
-                                </a>
-
-                                <a href="{% url 'voucher-delete' voucher.pk %}"
-                                   class="btn btn-sm btn-danger">
-                                    Delete
-                                </a>
-                            </td>
-                        </tr>
-                    {% endfor %}
-                </tbody>
-            </table>
+            <a href="{% url 'voucher-create' %}" class="btn btn-gold">
+                Create Voucher
+            </a>
         </div>
-    {% else %}
-        <p>No vouchers have been created yet.</p>
-    {% endif %}
+
+        {% if messages %}
+            {% for message in messages %}
+                <div class="citconnect-notice mb-3">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        {% endif %}
+
+        {% if vouchers %}
+            <div class="table-responsive mt-3">
+                <table class="table citconnect-table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Voucher Code</th>
+                            <th>Created By</th>
+                            <th>Created At</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        {% for voucher in vouchers %}
+                            <tr>
+                                <td>{{ voucher.voucher_code }}</td>
+                                <td>{{ voucher.created_by.user.username }}</td>
+                                <td>{{ voucher.created_at|date:"M d, Y" }}</td>
+                                <td>
+                                    <div class="d-flex gap-2 flex-wrap">
+                                        <a href="{% url 'voucher-update' voucher.pk %}"
+                                           class="btn btn-sm btn-outline-warning">
+                                            Edit
+                                        </a>
+
+                                        <a href="{% url 'voucher-delete' voucher.pk %}"
+                                           class="btn btn-sm btn-outline-danger">
+                                            Delete
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% else %}
+            <p class="mt-3">No vouchers have been created yet.</p>
+        {% endif %}
+
+    </div>
 </div>
+
 {% endblock %}

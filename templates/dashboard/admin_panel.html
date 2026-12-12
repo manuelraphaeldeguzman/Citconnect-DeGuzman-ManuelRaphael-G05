@@ -1,4 +1,3 @@
-
 {% extends "base.html" %}
 
 {% block title %}Staff Dashboard{% endblock %}
@@ -6,8 +5,9 @@
 {% block content %}
 
 <div class="container mt-4">
-    <div class="card shadow p-4">
-        <h2 class="text-primary">Staff Dashboard</h2>
+    <div class="card citconnect-card p-4">
+
+        <h2>Staff Dashboard</h2>
 
         <p>Welcome, Staff Member!</p>
 
@@ -20,14 +20,15 @@
         <p>Manage Wi-Fi vouchers and distribute them to students.</p>
 
         <div class="d-flex gap-2 flex-wrap">
-            <a href="{% url 'voucher-list' %}" class="btn btn-primary">
+            <a href="{% url 'voucher-list' %}" class="btn btn-gold">
                 Manage Vouchers
             </a>
 
-            <a href="{% url 'assignment-list' %}" class="btn btn-success">
+            <a href="{% url 'assignment-list' %}" class="btn btn-gold">
                 Manage Voucher Assignments
             </a>
         </div>
+
     </div>
 </div>
 

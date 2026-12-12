@@ -1,42 +1,47 @@
-
 {% extends "base.html" %}
 
 {% block title %}My Vouchers{% endblock %}
 
 {% block content %}
+
 <div class="container mt-4">
-    <h2 class="text-primary mb-3">My Wi-Fi Vouchers</h2>
+    <div class="card citconnect-card p-4">
 
-    <p>Here you can view the Wi-Fi vouchers assigned to your account.</p>
+        <h2 class="mb-3">My Wi-Fi Vouchers</h2>
 
-    {% if assignments %}
-        <div class="table-responsive">
-            <table class="table table-bordered table-striped">
-                <thead>
-                    <tr>
-                        <th>Voucher Code</th>
-                        <th>Date Assigned</th>
-                        <th>Expiration Date</th>
-                        <th>Status</th>
-                    </tr>
-                </thead>
+        <p>Here you can view the Wi-Fi vouchers assigned to your account.</p>
 
-                <tbody>
-                    {% for assignment in assignments %}
+        {% if assignments %}
+            <div class="table-responsive mt-3">
+                <table class="table citconnect-table table-bordered">
+                    <thead>
                         <tr>
-                            <td>{{ assignment.voucher.voucher_code }}</td>
-                            <td>{{ assignment.assigned_at|date:"M d, Y" }}</td>
-                            <td>{{ assignment.expiration_date|date:"M d, Y" }}</td>
-                            <td>{{ assignment.get_status_display }}</td>
+                            <th>Voucher Code</th>
+                            <th>Date Assigned</th>
+                            <th>Expiration Date</th>
+                            <th>Status</th>
                         </tr>
-                    {% endfor %}
-                </tbody>
-            </table>
-        </div>
-    {% else %}
-        <div class="alert alert-info">
-            You don't have any Wi-Fi vouchers assigned yet.
-        </div>
-    {% endif %}
+                    </thead>
+
+                    <tbody>
+                        {% for assignment in assignments %}
+                            <tr>
+                                <td>{{ assignment.voucher.voucher_code }}</td>
+                                <td>{{ assignment.assigned_at|date:"M d, Y" }}</td>
+                                <td>{{ assignment.expiration_date|date:"M d, Y" }}</td>
+                                <td>{{ assignment.get_status_display }}</td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% else %}
+            <div class="citconnect-notice mt-3">
+                You don't have any Wi-Fi vouchers assigned yet.
+            </div>
+        {% endif %}
+
+    </div>
 </div>
+
 {% endblock %}

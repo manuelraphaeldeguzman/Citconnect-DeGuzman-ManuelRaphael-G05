@@ -4,28 +4,36 @@
 
 {% block content %}
 <div class="container mt-4">
-    <div class="card shadow p-4">
-        <h2>
-            {% if object %}
-                Edit Voucher Assignment
-            {% else %}
-                Assign Voucher
-            {% endif %}
-        </h2>
+    <div class="row justify-content-center">
+        <div class="col-md-7">
+            <div class="card citconnect-card p-4">
 
-        <form method="POST">
-            {% csrf_token %}
+                <h2 class="mb-4">
+                    {% if object %}
+                        Edit Voucher Assignment
+                    {% else %}
+                        Assign Voucher
+                    {% endif %}
+                </h2>
 
-            {{ form.as_p }}
+                <form method="POST">
+                    {% csrf_token %}
 
-            <button type="submit" class="btn btn-primary">
-                Save Assignment
-            </button>
+                    {{ form.as_p }}
 
-            <a href="{% url 'assignment-list' %}" class="btn btn-secondary">
-                Cancel
-            </a>
-        </form>
+                    <div class="d-flex gap-2 mt-3">
+                        <button type="submit" class="btn btn-gold">
+                            Save Assignment
+                        </button>
+
+                        <a href="{% url 'assignment-list' %}" class="btn btn-outline-light">
+                            Cancel
+                        </a>
+                    </div>
+                </form>
+
+            </div>
+        </div>
     </div>
 </div>
 {% endblock %}

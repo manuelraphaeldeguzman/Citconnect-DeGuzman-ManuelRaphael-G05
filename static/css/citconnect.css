@@ -1,3 +1,7 @@
+/* ========================================
+   BASE
+======================================== */
+
 :root {
     --crimson: #861D2B;
     --crimson-light: #A92D3C;
@@ -82,4 +86,261 @@ body {
         rgba(80, 12, 27, 0.3)
     );
     clip-path: polygon(35% 0, 100% 25%, 85% 100%, 0 75%);
+}
+
+/* ========================================
+   NAVIGATION BAR
+======================================== */
+
+.citconnect-navbar {
+    background: linear-gradient(
+        90deg,
+        #641522,
+        #861D2B,
+        #A92D3C
+    );
+    border-bottom: 1px solid rgba(245, 197, 66, 0.35);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ========================================
+   CITCONNECT - CONTENT SURFACES
+======================================== */
+
+.citconnect-card {
+    background: rgba(75, 17, 29, 0.82);
+    border: 1px solid rgba(255, 248, 240, 0.14);
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.22);
+    color: #FFF8F0;
+    backdrop-filter: blur(12px);
+}
+
+.citconnect-card h1,
+.citconnect-card h2,
+.citconnect-card h3,
+.citconnect-card h4,
+.citconnect-card h5 {
+    color: #FFF8F0;
+}
+
+.citconnect-card p,
+.citconnect-card label {
+    color: #F3DDE0;
+}
+
+.citconnect-card .form-control,
+.citconnect-card .form-select {
+    background-color: rgba(255, 248, 240, 0.95);
+    border: 1px solid rgba(245, 197, 66, 0.35);
+    color: #381019;
+    border-radius: 8px;
+}
+
+.citconnect-card .form-control:focus,
+.citconnect-card .form-select:focus {
+    background-color: #FFF8F0;
+    border-color: #F5C542;
+    box-shadow: 0 0 0 0.2rem rgba(245, 197, 66, 0.2);
+}
+
+.citconnect-card .form-control::placeholder {
+    color: #927B7E;
+}
+
+
+/* ========================================
+   CITCONNECT - BUTTONS
+======================================== */
+
+.btn-gold {
+    background-color: #F5C542;
+    border: 1px solid #F5C542;
+    color: #381019 !important;
+    font-weight: 600;
+}
+
+.btn-gold:hover {
+    background-color: #E5B52F;
+    border-color: #E5B52F;
+    color: #381019;
+    transform: translateY(-1px);
+}
+
+/* ========================================
+   CITCONNECT - LINKS
+======================================== */
+
+.citconnect-card a {
+    color: #F5C542;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.citconnect-card a:hover {
+    color: #FFE08A;
+    text-decoration: underline;
+}
+
+/* ========================================
+   CITCONNECT - DASHBOARD INFO CARDS
+======================================== */
+
+.dashboard-info-card {
+    border-radius: 12px;
+    border: 1px solid rgba(255, 248, 240, 0.12);
+    color: #FFF8F0;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease;
+}
+
+.dashboard-info-card:hover {
+    transform: translateY(-3px);
+}
+
+.dashboard-info-card h5 {
+    color: #F5C542;
+    font-size: 0.95rem;
+}
+
+.dashboard-info-card h4 {
+    color: #FFF8F0;
+    font-weight: 600;
+}
+
+.info-one {
+    background: linear-gradient(135deg, #861D2B, #641522);
+}
+
+.info-two {
+    background: linear-gradient(135deg, #A92D3C, #861D2B);
+}
+
+.info-three {
+    background: linear-gradient(135deg, #741725, #4F101D);
+}
+
+/* ========================================
+   CITCONNECT - TEXT COLORS
+======================================== */
+
+/* General text inside content cards */
+.citconnect-card {
+    color: #FFF8F0;
+}
+
+/* Paragraphs */
+.citconnect-card p {
+    color: #F3DDE0 !important;
+}
+
+/* Bootstrap muted text override */
+.citconnect-card .text-muted {
+    color: #F3DDE0 !important;
+}
+
+/* Headings */
+.citconnect-card h1,
+.citconnect-card h2,
+.citconnect-card h3,
+.citconnect-card h4,
+.citconnect-card h5 {
+    color: #FFF8F0;
+}
+
+/* Links */
+.citconnect-card a:not(.btn) {
+    color: #F5C542;
+}
+
+/* ========================================
+   CITCONNECT - CONTENT DIVIDERS
+======================================== */
+
+.citconnect-card hr {
+    border-color: rgba(255, 248, 240, 0.3);
+    opacity: 1;
+    margin: 1.5rem 0;
+}
+
+/* ========================================
+   CITCONNECT - TABLES
+======================================== */
+
+.citconnect-table {
+    color: #FFF8F0;
+    border-color: rgba(255, 248, 240, 0.2);
+    margin-bottom: 0;
+}
+
+.citconnect-table thead th {
+    background-color: #641522;
+    color: #F5C542;
+    border-color: rgba(255, 248, 240, 0.2);
+    padding: 14px;
+}
+
+.citconnect-table tbody td {
+    background-color: rgba(134, 29, 43, 0.35);
+    color: #FFF8F0;
+    border-color: rgba(255, 248, 240, 0.15);
+    padding: 14px;
+    vertical-align: middle;
+}
+
+.citconnect-table tbody tr:hover td {
+    background-color: rgba(169, 45, 60, 0.55);
+    color: #FFF8F0;
+}
+
+/* ========================================
+   CITCONNECT - NOTIFICATIONS
+======================================== */
+
+.citconnect-notice {
+    background-color: rgba(245, 197, 66, 0.12);
+    border: 1px solid rgba(245, 197, 66, 0.4);
+    border-radius: 10px;
+    padding: 15px;
+    color: #FFF0C2;
+}
+
+/* ========================================
+   CITCONNECT - TABLE ACTION BUTTONS
+======================================== */
+
+.citconnect-table .btn-outline-warning {
+    color: #F5C542;
+    border-color: #F5C542;
+}
+
+.citconnect-table .btn-outline-warning:hover {
+    background-color: #F5C542;
+    color: #381019;
+}
+
+.citconnect-table .btn-outline-danger {
+    color: #FF8B98;
+    border-color: #FF8B98;
+}
+
+.citconnect-table .btn-outline-danger:hover {
+    background-color: #FF8B98;
+    color: #381019;
+}
+
+.btn-delete {
+    background-color: #B83245;
+    border: 1px solid #B83245;
+    color: #FFF8F0 !important;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
+
+.btn-delete:hover {
+    background-color: #922538;
+    border-color: #922538;
+    color: #FFF8F0 !important;
+    transform: translateY(-1px);
 }
