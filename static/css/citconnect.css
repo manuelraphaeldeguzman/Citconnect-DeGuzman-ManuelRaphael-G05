@@ -1,0 +1,85 @@
+:root {
+    --crimson: #861D2B;
+    --crimson-light: #A92D3C;
+    --crimson-dark: #641522;
+    --gold: #F5C542;
+    --warm-white: #FFF8F0;
+}
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(
+        135deg,
+        #861D2B 0%,
+        #741725 50%,
+        #641522 100%
+    );
+    position: relative;
+    overflow-x: hidden;
+    isolation: isolate;
+}
+
+.background-shapes {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.polygon {
+    position: absolute;
+    filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.18));
+}
+
+.polygon-one {
+    width: 55vw;
+    height: 65vh;
+    top: -20%;
+    left: -10%;
+    background: linear-gradient(
+        135deg,
+        rgba(196, 55, 72, 0.55),
+        rgba(134, 29, 43, 0.15)
+    );
+    clip-path: polygon(0 0, 100% 0, 75% 65%, 20% 100%);
+}
+
+.polygon-two {
+    width: 50vw;
+    height: 75vh;
+    top: -15%;
+    right: -15%;
+    background: linear-gradient(
+        225deg,
+        rgba(169, 45, 60, 0.65),
+        rgba(100, 21, 34, 0.2)
+    );
+    clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 60%);
+}
+
+.polygon-three {
+    width: 65vw;
+    height: 65vh;
+    bottom: -30%;
+    left: -15%;
+    background: linear-gradient(
+        45deg,
+        rgba(80, 12, 27, 0.65),
+        rgba(169, 45, 60, 0.25)
+    );
+    clip-path: polygon(0 20%, 65% 0, 100% 70%, 25% 100%);
+}
+
+.polygon-four {
+    width: 60vw;
+    height: 70vh;
+    bottom: -25%;
+    right: -15%;
+    background: linear-gradient(
+        315deg,
+        rgba(190, 48, 65, 0.45),
+        rgba(80, 12, 27, 0.3)
+    );
+    clip-path: polygon(35% 0, 100% 25%, 85% 100%, 0 75%);
+}

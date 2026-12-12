@@ -1,4 +1,4 @@
-
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,9 +10,17 @@
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
           rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/citconnect.css' %}">
 </head>
 
-<body class="bg-light">
+<body>
+
+    <div class="background-shapes">
+        <div class="polygon polygon-one"></div>
+        <div class="polygon polygon-two"></div>
+        <div class="polygon polygon-three"></div>
+        <div class="polygon polygon-four"></div>
+    </div>
 
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
         
